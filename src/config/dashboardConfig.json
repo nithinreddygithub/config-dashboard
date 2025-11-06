@@ -1,0 +1,118 @@
+{
+  "title": "Sales Overview",
+  "layout": "grid",
+  "widgets": [
+    {
+      "component": "card",
+      "title": "Total Revenue",
+      "dataSource": "revenueData",
+      "size": {
+        "xs": 12,
+        "sm": 6,
+        "md": 4
+      }
+    },
+    {
+      "component": "card",
+      "title": "Total Orders",
+      "dataSource": "ordersData",
+      "size": {
+        "xs": 12,
+        "sm": 6,
+        "md": 4
+      }
+    },
+    {
+      "component": "card",
+      "title": "Active Users",
+      "dataSource": "usersData",
+      "size": {
+        "xs": 12,
+        "sm": 6,
+        "md": 4
+      }
+    },
+    {
+      "component": "table",
+      "title": "Top Products",
+      "dataSource": "productsData",
+      "size": {
+        "xs": 12,
+        "sm": 12,
+        "md": 12
+      },
+      "options": {
+        "pageSize": 10,
+        "enableSorting": true,
+        "enablePagination": true
+      }
+    },
+    {
+      "component": "chart",
+      "title": "Category Distribution (Pie)",
+      "dataSource": "categoryDistributionData",
+      "size": {
+        "xs": 12,
+        "sm": 12,
+        "md": 6
+      },
+      "options": {
+        "chartType": "pie",
+        "showLegend": true,
+        "showValues": true
+      }
+    },
+    {
+      "component": "chart",
+      "title": "Monthly Revenue (Line)",
+      "dataSource": "monthlyRevenueData",
+      "size": {
+        "xs": 12,
+        "sm": 12,
+        "md": 6
+      },
+      "options": {
+        "chartType": "line",
+        "showPoints": true,
+        "showGrid": true,
+        "showValues": true
+      }
+    },
+    {
+      "component": "chart",
+      "title": "Top Products Revenue (Bar)",
+      "dataSource": "topProductsRevenueData",
+      "size": {
+        "xs": 12,
+        "sm": 12,
+        "md": 6
+      },
+      "options": {
+        "chartType": "bar",
+        "orientation": "vertical",
+        "barHeight": 120,
+        "showValues": true,
+        "showLabels": true
+      }
+    },
+    {
+      "component": "chart",
+      "title": "Region Sales (Horizontal Bar)",
+      "dataSource": "regionSalesData",
+      "size": {
+        "xs": 12,
+        "sm": 12,
+        "md": 6
+      },
+      "options": {
+        "chartType": "bar",
+        "orientation": "horizontal",
+        "height": 250,
+        "showValues": true,
+        "showLabels": true
+      }
+    }
+  ]
+}
+
+
